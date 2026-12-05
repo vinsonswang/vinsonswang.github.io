@@ -1,0 +1,7 @@
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Disallow:
+
+Sitemap: https://vinsonswang.github.io/frame-snip-support/sitemap.xml
